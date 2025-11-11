@@ -1,0 +1,246 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+.logo img {
+  width: 80px;       /* Default logo size */
+  height: auto;
+  border-radius: 8px; /* Optional rounded corners */
+}
+
+@media (max-width: 768px){
+  .logo img {
+    width: 100px; /* Smaller logo on mobile */
+  }
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0a3d62;
+  padding: 15px 30px;
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1em;
+  transition: color 0.3s;
+ 
+}
+
+.nav-links li a:hover {
+  color: #f1c40f;
+}
+
+/* Hide menu icon on desktop */
+.menu-toggle {
+  display: none;
+  font-size: 1.8em;
+  cursor: pointer;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #0a3d62;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+
+ .our-mission{
+    font-size: 24px;
+    font-weight: 900;
+    color: #6e6c6c;
+    margin-left: -18px;
+}
+.correspondent img{
+    width: 63px;
+    height: 63px;
+    border-radius: 50px;
+    margin-left: -6px;
+    object-fit: cover;
+}
+.college-name span{
+    margin-left:-23px;
+    color: #1FA1C2
+}
+.read-more .btn{
+    padding: 0px 5px;
+    float:right;
+    margin-right: 39px;
+    background-color:#1FA1C2;
+    margin-top: 19px;
+     
+
+}
+.read-more{
+    margin-right: -25px;
+    margin-top: 3px;
+}
+.card-header .row .col-md-2 i {
+    margin-top: 6px;
+
+}
+.card-size{
+    height:382px;
+} 
+.card-body p{
+ color:#38993C;
+}
+ 
+.card-body h5{
+ font-size: 17px;
+}
+.read-more button .row .col-md-3 i{
+    padding-top: 10px;
+    font-size: 14px;
+    position: relative;
+    left: 8px;
+    color:rgb(241, 243, 245);
+}
+.read-more button .row .col-md-9 p{
+    font-size: 10px;
+    position:relative;
+    top:9px;
+    right: 3px;
+    font-weight: 900;
+    color:rgb(241, 243, 245);
+     
+}
+.card-header .row{
+margin-top: 24px;
+ 
+}
+.card-header{
+    padding: 1px 22px!important;
+    border: 1px solid #ddd !important;
+}
+.adarsh{
+    margin-top:38px;
+}
+.paragraph-section p{
+    font-size: 13px;
+    text-align: justify;
+    color:#444444;
+}
+.read-more-two .btn{
+    padding: 0px 5px;
+    float:right;
+    margin-right: 39px;
+    background-color:#EB1212;
+    margin-bottom:16px;
+    
+     
+
+}
+  
+.read-more-two button .row .col-md-3 i{
+    padding-top: 10px !important;
+    font-size: 14px !important;
+    position: relative !important;
+    left: 8px!important;
+    color:rgb(241, 243, 245)!important;
+}
+.read-more-two button .row .col-md-9 p{
+    font-size: 10px!important;
+    position:relative!important;
+    top:9px!important;
+    right: 3px!important;
+    font-weight: 900!important;
+    color:rgb(241, 243, 245)!important;
+     
+}
+.read-more-two{
+ margin-top: 6px!important;
+ margin-right: -6px;
+ margin-top: 3px;
+ color:#444444;
+}
+.adarsh .row .col-md-8 p{
+ color:#1FA1C2!important;
+
+}
+.para-items p{
+    line-height: 15px!important;
+    margin-top: 15px;
+    font-size: 13px;
+    margin-left: 57px;
+    color:#444444;
+    font-size: 13px;
+    text-align: justify;
+    color: #444444;
+    margin-top: -10px;
+    letter-spacing:1px;
+}
+.para-items{
+    margin-top:17px;
+}
+.card-body h6{
+    margin-top: 11px;
+    margin-left: 13px;
+}
+.ipsum{
+color:#444444!important;
+text-align: justify;
+font-size: 13px;
+}
+.color{
+ color:#1FA1C2;   
+}
+.college-logo{
+    text-align:center;
+}
+.read-more-three{
+    margin-top: -26px;
+    margin-right:2px;
+}
+.read-more-three .btn{
+    padding: 1px;
+    float:right;
+    margin-right: 33px;
+    background-color:#ec700b;
+    margin-bottom:16px;
+    
+     
+
+}
+ 
+    /*background-color:#bc5e12;*/
+
+   
+/*
